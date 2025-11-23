@@ -1,0 +1,133 @@
+/* Reset */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* Header */
+header {
+  background: #222222;
+  color: #ffffff;
+  text-align: center;
+  padding: 2rem 1rem;
+}
+
+header h1 {
+  font-size: 2.2rem;
+  margin-bottom: 0.5rem;
+}
+
+/* Layout */
+body {
+  margin: 0;
+  padding-left: 150px;       /* reserve space for smaller fixed sidebar */
+  min-height: 100vh;
+  background-color: #0d0d0d; /* black */
+  color: #ffffff;            /* white */
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+}
+
+/* Sidebar */
+.sidebar {
+  position: fixed;           /* pinned to viewport */
+  top: 0;
+  left: 0;
+  width: 150px;              /* smaller width */
+  height: 100vh;             /* full viewport height */
+  background-color: #222222; /* black */
+  padding-top: 2rem;
+  border-right: 1px solid #333; /* subtle divider line */
+  z-index: 10;
+}
+
+.sidebar ul {
+  list-style: none;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+}
+
+.sidebar ul li {
+  flex: 1;
+}
+
+.sidebar ul li a {
+  display: block;
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 1rem;           /* slightly smaller text to match narrower sidebar */
+  padding: 0.8rem;
+  text-align: center;
+  transition: background 0.3s, color 0.3s;
+}
+
+.sidebar ul li a:hover {
+  background: #00aaff;
+  color: #0d0d0d; /* black text on hover */
+}
+
+
+
+/* Sections */
+section {
+  padding: 2rem;
+  border-bottom: 1px solid #333;
+}
+
+section h2 {
+  color: #00aaff;
+  margin-bottom: 1rem;
+}
+
+/* Links */
+a {
+  color: #00aaff;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+/* Skills */
+.skill {
+  margin-bottom: 1rem;
+  max-width: 300px;
+}
+
+.skill span {
+  display: block;
+  margin-bottom: 0.3rem;
+  font-weight: bold;
+}
+
+.bar {
+  background: #333;
+  border-radius: 5px;
+  overflow: hidden;
+  height: 20px;
+}
+
+.level {
+  height: 100%;
+  background: #00aaff;
+  width: 0;
+  transition: width 0.8s ease-in-out;
+}
+
+.l1 { width: 20%; }
+.l2 { width: 40%; }
+.l3 { width: 60%; }
+.l4 { width: 80%; }
+.l5 { width: 100%; }
+
+/* Footer */
+footer {
+  background: #222222;
+  color: #ffffff;
+  text-align: center;
+  padding: 1rem;
+}
